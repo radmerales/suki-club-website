@@ -6,7 +6,7 @@
     <meta name="description" content="Suki Club gives Philippine cafés a simple digital stamp card, a staff loyalty desk, and Google Wallet passes.">
     <title>Suki Club · Digital loyalty for Philippine cafés</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=3">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -55,9 +55,9 @@
           Swipe or use the arrows to follow the journey.
         </p>
 
-        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Customer journey">
+        <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Customer journey">
           <div class="carousel-track" data-carousel-track tabindex="0" aria-label="Journey steps">
-            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 5: Discover">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Discover">
               <div class="slide-visual visual-discover" aria-hidden="true">
                 <div class="qr-tile">
                   <svg viewBox="0 0 96 96" width="112" height="112" role="presentation">
@@ -87,7 +87,7 @@
               </div>
             </article>
 
-            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 5: Join">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Join">
               <div class="slide-visual visual-join" aria-hidden="true">
                 <div class="mini-form">
                   <span class="mini-form-title">Join Suki Club</span>
@@ -103,7 +103,7 @@
               </div>
             </article>
 
-            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 5: Collect stamps">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Collect stamps">
               <div class="slide-visual visual-stamps" aria-hidden="true">
                 <div class="mock-card">
                   <div class="mock-card-head">
@@ -125,7 +125,7 @@
               </div>
             </article>
 
-            <article class="carousel-slide" aria-roledescription="slide" aria-label="4 of 5: Google Wallet">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Google Wallet">
               <div class="slide-visual visual-wallet" aria-hidden="true">
                 <div class="mock-pass">
                   <div class="mock-pass-top">
@@ -144,7 +144,7 @@
               </div>
             </article>
 
-            <article class="carousel-slide" aria-roledescription="slide" aria-label="5 of 5: Redeem">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Redeem">
               <div class="slide-visual visual-redeem" aria-hidden="true">
                 <div class="mock-card">
                   <div class="mock-card-head">
@@ -222,6 +222,6 @@
         <p><a href="https://radmerales.github.io/suki-club-support/">Customer support</a></p>
       </div>
     </footer>
-    <script src="journey.js" defer></script>
+    <script src="journey.js?v=3" defer></script>
   </body>
 </html>

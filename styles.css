@@ -515,18 +515,28 @@ input[aria-invalid="true"] { border-color: var(--danger); }
   margin-top: 1rem;
 }
 .carousel-dots { display: flex; align-items: center; gap: 0.375rem; }
+.carousel-dots { gap: 0; }
 .carousel-dot {
-  width: 0.5rem;
-  height: 0.5rem;
+  display: inline-grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  place-items: center;
   border: 0;
   border-radius: 999px;
   padding: 0;
-  background: #d4d4d4;
+  background: transparent;
   cursor: pointer;
+}
+.carousel-dot::after {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: #d4d4d4;
+  content: "";
   transition: width 160ms ease, background-color 160ms ease;
 }
-.carousel-dot:hover { background: #b8b8b8; }
-.carousel-dot[aria-current="true"] { width: 1.5rem; background: var(--brand); }
+.carousel-dot:hover::after { background: #b8b8b8; }
+.carousel-dot[aria-current="true"]::after { width: 1.25rem; background: var(--brand); }
 .carousel-count { margin: 0; color: var(--muted); font-size: 0.8125rem; font-weight: 600; }
 
 /* Slide visuals */
