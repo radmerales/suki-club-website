@@ -35,26 +35,142 @@
         </div>
       </section>
 
-      <section class="how-it-works" id="how-it-works" aria-labelledby="how-title">
-        <p class="eyebrow">Simple by design</p>
-        <h2 id="how-title">Your next visit, made a little better</h2>
-        <ol class="steps">
-          <li class="card">
-            <span class="step-number" aria-hidden="true">1</span>
-            <h3>Join at the counter</h3>
-            <p>Customers scan the café's QR code or open the sign-up link and enter their name and mobile number.</p>
-          </li>
-          <li class="card">
-            <span class="step-number" aria-hidden="true">2</span>
-            <h3>Collect stamps</h3>
-            <p>When they order, staff look up the customer by name or phone and add a stamp in one tap.</p>
-          </li>
-          <li class="card">
-            <span class="step-number" aria-hidden="true">3</span>
-            <h3>Enjoy a reward</h3>
-            <p>Once the card is full, staff redeem the café's reward and the card starts fresh.</p>
-          </li>
-        </ol>
+      <section class="how-it-works journey" id="how-it-works" aria-labelledby="how-title">
+        <div class="journey-head">
+          <div>
+            <p class="eyebrow">The customer journey</p>
+            <h2 id="how-title">From first scan to free drink</h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" type="button" data-carousel-prev aria-label="Previous step">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="carousel-btn" type="button" data-carousel-next aria-label="Next step">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="section-lead">
+          Five simple moments, from the first QR scan to the reward on the counter.
+          Swipe or use the arrows to follow the journey.
+        </p>
+
+        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Customer journey">
+          <div class="carousel-track" data-carousel-track tabindex="0" aria-label="Journey steps">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 5: Discover">
+              <div class="slide-visual visual-discover" aria-hidden="true">
+                <div class="qr-tile">
+                  <svg viewBox="0 0 96 96" width="112" height="112" role="presentation">
+                    <rect width="96" height="96" rx="10" fill="#ffffff"/>
+                    <g fill="#202020">
+                      <path d="M12 12h24v24H12zm6 6v12h12V18zM60 12h24v24H60zm6 6v12h12V18zM12 60h24v24H12zm6 6v12h12V66z"/>
+                      <rect x="42" y="12" width="7" height="7"/>
+                      <rect x="42" y="26" width="7" height="12"/>
+                      <rect x="48" y="44" width="12" height="7"/>
+                      <rect x="66" y="44" width="7" height="7"/>
+                      <rect x="78" y="48" width="7" height="12"/>
+                      <rect x="42" y="60" width="7" height="7"/>
+                      <rect x="54" y="64" width="12" height="7"/>
+                      <rect x="42" y="76" width="7" height="12"/>
+                      <rect x="66" y="78" width="10" height="10"/>
+                      <rect x="80" y="72" width="5" height="16"/>
+                    </g>
+                  </svg>
+                  <span class="qr-caption">Scan to join</span>
+                </div>
+                <span class="visual-chip">Table tent · Receipt · Counter</span>
+              </div>
+              <div class="slide-copy">
+                <p class="slide-step">Step 1 · Discover</p>
+                <h3>They spot the QR</h3>
+                <p>A table tent, receipt, or counter card points customers to your café's join link. No app store search required.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 5: Join">
+              <div class="slide-visual visual-join" aria-hidden="true">
+                <div class="mini-form">
+                  <span class="mini-form-title">Join Suki Club</span>
+                  <span class="mini-field"><span>Name</span>Mia Santos</span>
+                  <span class="mini-field"><span>Mobile</span>+63 917 555 0111</span>
+                  <span class="mini-submit">Get my card</span>
+                </div>
+              </div>
+              <div class="slide-copy">
+                <p class="slide-step">Step 2 · Join</p>
+                <h3>They join in seconds</h3>
+                <p>Name and mobile number are all it takes. No app download, no account, no password to remember.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 5: Collect stamps">
+              <div class="slide-visual visual-stamps" aria-hidden="true">
+                <div class="mock-card">
+                  <div class="mock-card-head">
+                    <span class="mock-card-name">Mia's card</span>
+                    <span class="mock-card-count">3 of 10 stamps</span>
+                  </div>
+                  <div class="mock-stamps">
+                    <span class="stamp-filled"></span><span class="stamp-filled"></span><span class="stamp-filled"></span>
+                    <span class="stamp"></span><span class="stamp"></span><span class="stamp"></span>
+                    <span class="stamp"></span><span class="stamp"></span><span class="stamp"></span><span class="stamp"></span>
+                  </div>
+                  <p class="mock-card-note">7 more for a free drink</p>
+                </div>
+              </div>
+              <div class="slide-copy">
+                <p class="slide-step">Step 3 · Collect</p>
+                <h3>Stamps add up</h3>
+                <p>At the counter, staff look up the customer by name or phone and add a stamp in one tap.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="4 of 5: Google Wallet">
+              <div class="slide-visual visual-wallet" aria-hidden="true">
+                <div class="mock-pass">
+                  <div class="mock-pass-top">
+                    <span class="mock-pass-brand"><span class="mock-pass-dot"></span>Suki Café</span>
+                    <span class="mock-pass-wallet">Google Wallet</span>
+                  </div>
+                  <span class="mock-pass-member">Mia Santos</span>
+                  <span class="mock-pass-progress">3 of 10 stamps</span>
+                  <div class="mock-pass-bar"><span style="width: 30%"></span></div>
+                </div>
+              </div>
+              <div class="slide-copy">
+                <p class="slide-step">Step 4 · Wallet</p>
+                <h3>Their card lives in Google Wallet</h3>
+                <p>One tap saves the loyalty pass. Stamp progress is always a glance away, right next to their boarding passes.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="5 of 5: Redeem">
+              <div class="slide-visual visual-redeem" aria-hidden="true">
+                <div class="mock-card">
+                  <div class="mock-card-head">
+                    <span class="mock-card-name">Mia's card</span>
+                    <span class="mock-card-count">10 of 10 stamps</span>
+                  </div>
+                  <div class="mock-reward">
+                    <strong>Free drink ready</strong>
+                    <span>Show this card at the counter</span>
+                  </div>
+                  <span class="mock-redeem-btn">Redeem reward</span>
+                </div>
+              </div>
+              <div class="slide-copy">
+                <p class="slide-step">Step 5 · Redeem</p>
+                <h3>Reward time</h3>
+                <p>When the card is full, staff redeem the reward in one tap and the customer's next card begins.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-footer">
+          <div class="carousel-dots" data-carousel-dots></div>
+          <p class="carousel-count" data-carousel-count aria-live="polite">Step 1 of 5</p>
+        </div>
       </section>
 
       <section class="section" id="whats-included" aria-labelledby="included-title">
@@ -106,5 +222,6 @@
         <p><a href="https://radmerales.github.io/suki-club-support/">Customer support</a></p>
       </div>
     </footer>
+    <script src="journey.js" defer></script>
   </body>
 </html>
